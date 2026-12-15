@@ -51,6 +51,8 @@ body.d .wrap aside p:not(.meta){font-size:15px}
 .d main h2{font-size:clamp(30px,3vw,43px);line-height:1.16;letter-spacing:-.04em;text-wrap:balance}
 .d main p{margin-bottom:0}
 .d .meta{font-size:15px}
+#experience .meta{margin-top:6px}
+@media(max-width:360px){.d nav{font-size:13px;gap:4px}}
 .d article p a[target]{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:#acbce8}
 .d article p a[target]:hover{text-decoration-color:currentColor}
 .d article p a span{font:14px Arial}
